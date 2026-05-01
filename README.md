@@ -1,6 +1,6 @@
 # neat-up
 
-A fork of [khazix-skills / neat-freak](https://github.com/KKKKhazix/khazix-skills/tree/main/neat-freak) — an end-of-session knowledge base synchronization skill for AI agents.
+A fork and personalized revisions of [khazix-skills / neat-freak](https://github.com/KKKKhazix/khazix-skills/tree/main/neat-freak) — an end-of-session knowledge base synchronization skill for AI agents.
 
 ---
 
